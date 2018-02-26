@@ -1,1 +1,1 @@
-[test](/wiki)
+[test](/cointiger/api-docs/wiki)
