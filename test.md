@@ -1,1 +1,1 @@
-test
+[test](/cointiger/api-docs/wiki/test)
