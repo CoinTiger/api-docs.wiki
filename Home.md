@@ -80,6 +80,10 @@
 
 ### 三、Trading API接口（https）
 
+```
+适用于CoinTiger.com
+```
+
 - [创建订单](/cointiger/api-docs/wiki/Home)
 
 - [获取当前委托](/cointiger/api-docs/wiki/Home)
