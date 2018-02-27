@@ -64,11 +64,11 @@
 适用于CoinTiger.com
 ```
 
-- [K线行情]: (/cointiger/api-docs/wiki/Home)
+- [K线行情](/cointiger/api-docs/wiki/Home)
 
-- [前24小时行情]: /cointiger/api-docs/wiki/
+- [前24小时行情](/cointiger/api-docs/wiki/Home)
 
-- [实时成交信息]: /cointiger/api-docs/wiki/
+- [实时成交信息](/cointiger/api-docs/wiki/Home)
 
 - [深度盘口]: /cointiger/api-docs/wiki/
 
