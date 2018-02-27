@@ -66,17 +66,17 @@
 适用于CoinTiger.com
 ```
 
-- [K线行情](/cointiger/api-docs/wiki/Home)
+- [K线行情](/cointiger/api-docs/wiki/Public-K线行情)
 
-- [前24小时行情](/cointiger/api-docs/wiki/Home)
+- [前24小时行情](/cointiger/api-docs/wiki/Public-前24小时行情)
 
-- [实时成交信息](/cointiger/api-docs/wiki/Home)
+- [实时成交信息](/cointiger/api-docs/wiki/Public-实时成交信息)
 
-- [深度盘口](/cointiger/api-docs/wiki/Home)
+- [深度盘口](/cointiger/api-docs/wiki/Public-深度盘口)
 
-- [K线历史数据](/cointiger/api-docs/wiki/Home)
+- [K线历史数据](/cointiger/api-docs/wiki/Public-K线历史数据)
 
-- [成交历史数据](/cointiger/api-docs/wiki/Home)
+- [成交历史数据](/cointiger/api-docs/wiki/Public-成交历史数据)
 
 ### 三、Trading API接口（https）
 
@@ -84,14 +84,14 @@
 适用于CoinTiger.com
 ```
 
-- [创建订单](/cointiger/api-docs/wiki/Home)
+- [创建订单](/cointiger/api-docs/wiki/Trading-创建订单)
 
-- [获取当前委托](/cointiger/api-docs/wiki/Home)
+- [获取当前委托](/cointiger/api-docs/wiki/Trading-获取当前委托)
 
-- [取消订单](/cointiger/api-docs/wiki/Home)
+- [取消订单](/cointiger/api-docs/wiki/Trading-取消订单)
 
-- [获取历史委托](/cointiger/api-docs/wiki/Home)
+- [获取历史委托](/cointiger/api-docs/wiki/Trading-获取历史委托)
 
-- [获取成交记录](/cointiger/api-docs/wiki/Home)
+- [获取成交记录](/cointiger/api-docs/wiki/Trading-获取成交记录)
 
-- [获取资金情况](/cointiger/api-docs/wiki/Home)
+- [获取资金情况](/cointiger/api-docs/wiki/Trading-获取资金情况)
