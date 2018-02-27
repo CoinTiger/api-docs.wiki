@@ -8,9 +8,9 @@
 {
  "event":"sub",
  "params":{
- 		"channel":"market_$base$quote_ticker",
- 		"cb_id":"自定义"
- 		}
+ 	"channel":"market_$base$quote_ticker",
+ 	"cb_id":"自定义"
+ 	  }
 }
 ```
 
@@ -50,7 +50,7 @@
 		"low":2321.22,//最低价
 		"rose":-0.2922,//涨幅
 		"ts":1506584998239//数据产生时间
-	}
+	       }
 }
 
 ```
