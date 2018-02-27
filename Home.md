@@ -2,7 +2,7 @@
 
 支持**所有在CoinTiger站**交易中的交易对
 
-域名：服务器使用api.cointiger.com
+域名：api.cointiger.com
 
 ## 一、API请求地址
 
@@ -63,7 +63,7 @@
 
 
 ```
-适用于CoinTiger.com
+适用于coinTiger.com
 ```
 
 - [K线行情](/cointiger/api-docs/wiki/Public-K线行情)
@@ -81,7 +81,7 @@
 ### 三、Trading API接口（https）
 
 ```
-适用于CoinTiger.com
+适用于coinTiger.com
 ```
 
 - [创建订单](/cointiger/api-docs/wiki/Trading-创建订单)
