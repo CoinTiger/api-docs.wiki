@@ -35,30 +35,30 @@
 		"amount": "1.000",
 		"icon": "",
 		"title": "委托数量"
-	},
+	          },
 	"age_price": {
 		"amount": "0.00000000",
 		"icon": "",
 		"title": "平均成交价"
-	},
+	             },
 	"side": "BUY",
 	"price": {
 		"amount": "0.04478883",
 		"icon": "",
 		"title": "委托价格"
-	},
+	         },
 	"created_at": 1513415184838,
 	"deal_volume": {
 		"amount": "0.00000000",
 		"icon": "",
 		"title": "成交量"
-	},
+	               },
 	"id": 196,
 	"label": {
 		"go": "trade",
 		"title": "已成交",
 		"click": 1
-	},
+	         },
 	"side_msg": "买入"
 }
 
