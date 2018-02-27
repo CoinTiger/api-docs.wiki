@@ -59,13 +59,12 @@
 
 ## 二、Public API接口(websocket)
 
-[^适用于CoinTiger.com]: 
 
 ```
 适用于CoinTiger.com
 ```
 
-- [K线行情]: /cointiger/api-docs/wiki/
+- [K线行情]: (/cointiger/api-docs/wiki/Home)
 
 - [前24小时行情]: /cointiger/api-docs/wiki/
 
