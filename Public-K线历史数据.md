@@ -28,7 +28,9 @@
  "event_rep":"rep",
  "channel":"market_$base$quote_kline_[1min/5min/15min/30min/60min/1day/1week/1month]",
  "cb_id":"原路返回",
- "since":"1506602880",//since缺省时返回最新300条，有值时返回大于since的最多1小时数据，since有强校验，不能早于当前1小时
+ "since":"1506602880",
+       //since缺省时返回最新300条，有值时返回大于since的最多1小时数据，
+       //since有强校验，不能早于当前1小时<b/>//since取到59
  "ts":1506584998239,//请求时间
  "data":[//300条
  	{
