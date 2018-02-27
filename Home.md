@@ -8,16 +8,12 @@
 
   **rest api**  
 ```
-   http://59.110.224.255/exchange/trading/api  (测试)
-
-   https://www.cointiger.com/exchange/trading/api  (生产)
+   https://api.cointiger.com/exchange/trading/api  (生产)
 ```
 
  **wss api**<br/>
 ```
-   ws://59.110.224.255/exchange-market/ws (测试) 
-
-   wss://www.cointiger.com/exchange-market/ws (生产)
+   wss://api.cointiger.com/exchange-market/ws (生产)
 ```
 
   注：header必须携带参数
