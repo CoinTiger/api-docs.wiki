@@ -8,8 +8,8 @@
 {
  "event":"sub",
  "params":{
- 	"channel":"market_$base$quote_ticker",
- 	"cb_id":"自定义"
+ 	    "channel":"market_$base$quote_ticker",
+ 	    "cb_id":"自定义"
  	  }
 }
 ```
