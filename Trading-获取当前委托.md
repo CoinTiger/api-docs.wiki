@@ -35,7 +35,7 @@
 		"amount": "1.000",
 		"icon": "",
 		"title": "委托数量"
-	},
+	          },
 	"side": "BUY",
 	"price": {
 		"amount": "0.04478883",
