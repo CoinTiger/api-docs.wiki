@@ -94,4 +94,4 @@
 
 - [获取成交记录](/cointiger/api-docs/wiki/Trading-获取成交记录)
 
-- [获取资金情况](/cointiger/api-docs/wiki/Trading-获取资金情况)
+- [获取资金状况](/cointiger/api-docs/wiki/Trading-获取资金状况)
