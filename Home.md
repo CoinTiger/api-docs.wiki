@@ -24,8 +24,8 @@
 
 #### 1. 通用规则	
 
-&nbsp;&nbsp; 1. 所有api，除白名单(public api)外，需要携带参数sign
- 2.  所有api需携带参数time(时间戳)，及sign(签名，白名单内api除外)
+&nbsp;&nbsp; 1. 所有api，除白名单(public api)外，需要携带参数sign<br/>&nbsp;&nbsp;
+ 2.  所有api需携带参数time(时间戳)，及sign(签名，白名单内api除外)<br/>&nbsp;&nbsp;
 
  3.  sign签名验证规则： 
 
