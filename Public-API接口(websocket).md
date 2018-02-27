@@ -1,0 +1,15 @@
+```
+适用于CoinTiger.com
+```
+
+- [K线行情](/cointiger/api-docs/wiki/Public-K线行情)
+
+- [前24小时行情](/cointiger/api-docs/wiki/Public-前24小时行情)
+
+- [实时成交信息](/cointiger/api-docs/wiki/Public-实时成交信息)
+
+- [深度盘口](/cointiger/api-docs/wiki/Public-深度盘口)
+
+- [K线历史数据](/cointiger/api-docs/wiki/Public-K线历史数据)
+
+- [成交历史数据](/cointiger/api-docs/wiki/Public-成交历史数据)
