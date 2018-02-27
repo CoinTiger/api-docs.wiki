@@ -41,18 +41,18 @@
 		"amount": "0.04478883",
 		"icon": "",
 		"title": "委托价格"
-	},
+	         },
 	"created_at": 1513415184838,
 	"id": 196,
 	"label": {
 		"title": "撤单",
 		"click": 1
-	},
+	         },
 	"remain_volume": {
 		"amount": "1.00000000",
 		"icon": "",
 		"title": "尚未成交"
-	},
+	        },
 	"side_msg": "买入"
 }
 
