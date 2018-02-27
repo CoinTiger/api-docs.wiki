@@ -2,7 +2,7 @@
 
 # 获取资金状况
 
-**/api/user/balance  (GET) **
+**/api/user/balance  (GET)**
 
  **请求参数**
 
