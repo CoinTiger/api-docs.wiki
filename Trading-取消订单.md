@@ -2,7 +2,7 @@
 
 # 取消订单
 
-**/api/order  (DELETE) **
+**/api/order  (DELETE)**
 
  **请求参数**
 
