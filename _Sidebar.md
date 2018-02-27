@@ -1,4 +1,4 @@
-## 二、Public API接口(websocket)
+## Public API接口(websocket)
 
 
 ```
@@ -17,7 +17,7 @@
 
 - [成交历史数据](/cointiger/api-docs/wiki/Public-成交历史数据)
 
-### 三、Trading API接口（https）
+### Trading API接口（https）
 
 ```
 适用于CoinTiger.com
