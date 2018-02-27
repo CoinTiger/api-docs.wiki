@@ -7,14 +7,14 @@
 ## 一、API请求地址
 
   **rest api**  
-&nbsp;&nbsp;http://59.110.224.255/exchange/trading/api  (测试)
+&nbsp;&nbsp;&nbsp;&nbsp;http://59.110.224.255/exchange/trading/api  (测试)
 
-&nbsp;&nbsp;https://www.cointiger.com/exchange/trading/api  (生产)
+&nbsp;&nbsp;&nbsp;&nbsp;https://www.cointiger.com/exchange/trading/api  (生产)
 
- **wss api** 
-&nbsp;&nbsp;ws://59.110.224.255/exchange-market/ws (测试) 
+ **wss api**
+&nbsp;&nbsp;&nbsp;&nbsp;ws://59.110.224.255/exchange-market/ws (测试) 
 
-&nbsp;&nbsp;wss://www.cointiger.com/exchange-market/ws (生产)
+&nbsp;&nbsp;&nbsp;&nbsp;wss://www.cointiger.com/exchange-market/ws (生产)
 
   注：header必须携带参数
 
