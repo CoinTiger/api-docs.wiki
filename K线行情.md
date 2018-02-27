@@ -5,10 +5,11 @@
  
 
 ```
-{  "event":"sub",
-   "params"：{
-        "channel":"market_$base$quote_kline_[1min/5min/15min/30min/60min/1day/1week/1month]",
-        "cb_id":"自定义"
+{  
+  "event":"sub",
+  "params"：{
+      "channel":"market_$base$quote_kline_[1min/5min/15min/30min/60min/1day/1week/1month]",
+      "cb_id":"自定义"
              }
 }
 ```
@@ -21,11 +22,11 @@
 
 ```
 {
-      "event_rep":"subed",
-      "channel":"market_$base$quote_kline_[1min/5min/15min/30min/60min/1day/1week/1month]",
-      "cb_id":"原路返回",
-      "ts":1506584998239,
-      "status":"ok"
+     "event_rep":"subed",
+     "channel":"market_$base$quote_kline_[1min/5min/15min/30min/60min/1day/1week/1month]",
+     "cb_id":"原路返回",
+     "ts":1506584998239,
+     "status":"ok"
 }
 ```
 
