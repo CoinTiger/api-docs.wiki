@@ -62,3 +62,7 @@
 - [获取成交记录](/cointiger/api-docs/wiki/Trading-获取成交记录)
 
 - [获取资金状况](/cointiger/api-docs/wiki/Trading-获取资金状况)
+
+
+`[返回首页](/cointiger/api-docs/wiki/Home)
+English Documents [click here](/cointiger/api-docs-en/wiki/Home)`
