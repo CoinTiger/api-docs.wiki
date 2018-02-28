@@ -40,9 +40,9 @@ WebSocket Client 应该返回：
 {
  "event":"sub",
  "params":{
- 			"channel":"xxx",// xxx为对应的要订阅的频道名称
- 			"cb_id":"自定义"
- 		  }
+ 	    "channel":"xxx",// xxx为对应的要订阅的频道名称
+ 	    "cb_id":"自定义"
+          }
 }
 ```
 
@@ -58,8 +58,8 @@ WebSocket Client 订阅数据之后，可以取消订阅，取消订阅之后 We
 {
  "event":"unsub",
  "params":{
- 			"channel":"xxx",// xxx为对应的要订阅的频道名称
- 			"cb_id":"自定义"
- 		  }
+ 	    "channel":"xxx",// xxx为对应的要订阅的频道名称
+ 	    "cb_id":"自定义"
+ 	  }
 }
 ```
