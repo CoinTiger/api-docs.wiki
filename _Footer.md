@@ -1,2 +1,2 @@
-   [返回首页](/cointiger/api-docs/wiki/Home)<br/><br/>
-   English Documents [click here](/cointiger/api-docs-en/wiki/Home)
+   [Home](/cointiger/api-docs-en/wiki/Home)<br/><br/>
+   [中文文档](/cointiger/api-docs/wiki/Home)
