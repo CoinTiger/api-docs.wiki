@@ -30,6 +30,7 @@
 ```
 适用于coinTiger.com
 ```
+- [请求与订阅说明](/cointiger/api-docs/wiki/Public-请求与订阅说明)
 
 - [K线行情](/cointiger/api-docs/wiki/Public-K线行情)
 
