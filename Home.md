@@ -22,7 +22,7 @@
 
 
 
-## 二、Public API接口(websocket)
+## 二、Public API接口(Websocket)
 
 
 ```
@@ -46,6 +46,7 @@
 ```
 适用于coinTiger.com
 ```
+- [交易API签名规则](/cointiger/api-docs/wiki/Trading-API-签名规则)
 
 - [创建订单](/cointiger/api-docs/wiki/Trading-创建订单)
 
