@@ -4,6 +4,8 @@
 
 域名：api.cointiger.com
 
+**注：CoinTiger API 目前为内测阶段，如需开通，请将用户名和联系方式发送至support@cointiger.com**
+
 ## 一、API请求地址
 
   **rest api**  
