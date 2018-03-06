@@ -1,5 +1,9 @@
 # 成交历史数据
 
+> NOTE
+>
+> 替换$symbol$为tchbtc, ethbtc等相应币对
+
 **请求**
 
  
@@ -8,7 +12,7 @@
 {
  "event":"req",
  "params":{
-        "channel":"market_$base$quote_trade_ticker",
+        "channel":"market_$symbol$_trade_ticker",
         "cb_id":"自定义",
         "top":200
 	  }
@@ -24,7 +28,7 @@
 ```
 {
  "event_rep":"rep",
- "channel":"market_$base$quote_trade_ticker",
+ "channel":"market_$symbol$_trade_ticker",
  "cb_id":"原路返回",
  "ts":1506584998239,
  "status":"ok",
