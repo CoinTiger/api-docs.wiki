@@ -1,8 +1,9 @@
 # K线行情
 
+请替换$symbol为tchbtc, ethbtc等相应币对
+
 **请求**
 
- 
 
 ```
 {  
@@ -39,7 +40,6 @@
 ```
 {
   "channel":"market_$symbol_kline_[1min/5min/15min/30min/60min/1day/1week/1month]",
-	//订阅的交易对行情$symbol表示tchbtc, ethbtc等
    "ts":1506584998239,//请求时间
    "tick":{
  	 "id":1506602880,//时间刻度起始值
