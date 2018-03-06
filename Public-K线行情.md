@@ -1,6 +1,6 @@
 # K线行情
 
-<b style='color:red'>请替换$symbol为tchbtc, ethbtc等相应币对</b>
+__替换$symbol为tchbtc, ethbtc等相应币对__
 
 **请求**
 
