@@ -8,7 +8,7 @@
 {  
  "event":"sub",
  "params"：{
-    "channel":"market_$base$quote_kline_[1min/5min/15min/30min/60min/1day/1week/1month]",
+    "channel":"market_$symbol_kline_[1min/5min/15min/30min/60min/1day/1week/1month]",
     "cb_id":"自定义"
            }
 }
@@ -23,7 +23,7 @@
 ```
 {
   "event_rep":"subed",
-  "channel":"market_$base$quote_kline_[1min/5min/15min/30min/60min/1day/1week/1month]",
+  "channel":"market_$symbol_kline_[1min/5min/15min/30min/60min/1day/1week/1month]",
   "cb_id":"原路返回",
   "ts":1506584998239,
   "status":"ok"
@@ -38,8 +38,8 @@
 
 ```
 {
-  "channel":"market_$base$quote_kline_[1min/5min/15min/30min/60min/1day/1week/1month]",
-	//订阅的交易对行情$base$quote表示btckrw等
+  "channel":"market_$symbol_kline_[1min/5min/15min/30min/60min/1day/1week/1month]",
+	//订阅的交易对行情$symbol表示tchbtc, ethbtc等
    "ts":1506584998239,//请求时间
    "tick":{
  	 "id":1506602880,//时间刻度起始值
