@@ -1,5 +1,9 @@
 # K线历史数据
 
+> NOTE
+>
+> 替换$symbol$为tchbtc, ethbtc等相应币对
+
 **请求**
 
  
@@ -8,7 +12,7 @@
 {
  "event":"req",
  "params":{
- 	"channel":"market_$base$quote_kline_[1min/5min/15min/30min/60min/1day/1week/1month]",
+ 	"channel":"market_$symbol$_kline_[1min/5min/15min/30min/60min/1day/1week/1month]",
 	"cb_id":"自定义",
 	"since":"1506602880"
 	  }
@@ -26,7 +30,7 @@
 ```
 {
  "event_rep":"rep",
- "channel":"market_$base$quote_kline_[1min/5min/15min/30min/60min/1day/1week/1month]",
+ "channel":"market_$symbol$_kline_[1min/5min/15min/30min/60min/1day/1week/1month]",
  "cb_id":"原路返回",
  "since":"1506602880",
        //since缺省时返回最新300条，有值时返回大于since的最多1小时数据，
