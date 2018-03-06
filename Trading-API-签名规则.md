@@ -8,7 +8,7 @@
 
 3. &nbsp;&nbsp; sign签名验证规则： 
 
-    1)    POST请求，SRV会合并post及get的所有参数，请勿设置相同的key，POST时，time,token,sign也放到get参数中
+    1)    POST请求，请勿设置相同的key，POST时，time,token,sign也放到请求URL参数列表中
 
     2)    分配给用户的apikey和apisecret为加密秘钥，请安全保存
 
