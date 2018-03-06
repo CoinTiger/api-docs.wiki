@@ -11,7 +11,7 @@
 | api_key | 必填   | 平台分配的api key  |
 | offset  | 必填   | 起始行数，最小为1     |
 | limit   | 必填   | 获取的条数         |
-| symbol  | 必填   | 市场标记，如：ethbtc |
+| symbol  | 必填   | 如，tchbtc, ethbtc |
 | time    | 必填   | 时间戳           |
 | sign    | 必填   | 签名            |
 
