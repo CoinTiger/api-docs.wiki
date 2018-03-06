@@ -1,5 +1,9 @@
 # 深度盘口
 
+> NOTE
+>
+> 替换$symbol$为tchbtc, ethbtc等相应币对
+
 **请求**
 
  
@@ -8,7 +12,7 @@
 {
  "event":"sub",
  "params":{
- 	    "channel":"market_$base$quote_depth_step[0-2]",
+ 	    "channel":"market_$symbol$_depth_step[0-2]",
  	    "cb_id":"自定义",
  	    "asks":150,
  	    "bids":150
@@ -25,7 +29,7 @@
 ```
 {
  "event_rep":"subed",
- "channel":"market_$base$quote_depth_step[0-2]",
+ "channel":"market_$symbol$_depth_step[0-2]",
  "cb_id":"原路返回",
  "asks":150,
  "bids":150,
@@ -42,8 +46,8 @@
 
 ```
 {
- "channel":"market_$base$quote_depth_step[0-2]",
-            //$base$quote表示btckrw等,深度有3个维度，0、1、2
+ "channel":"market_$symbol$_depth_step[0-2]",
+            //深度有3个维度，0、1、2
  "ts":1506584998239,//请求时间
  "tick":{
 	 "asks":[//卖盘
