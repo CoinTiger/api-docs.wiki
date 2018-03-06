@@ -1,6 +1,7 @@
 # K线行情
 
-__替换$symbol为tchbtc, ethbtc等相应币对__
+> NOTE
+替换$symbol$为tchbtc, ethbtc等相应币对
 
 **请求**
 
@@ -9,7 +10,7 @@ __替换$symbol为tchbtc, ethbtc等相应币对__
 {  
  "event":"sub",
  "params"：{
-    "channel":"market_$symbol_kline_[1min/5min/15min/30min/60min/1day/1week/1month]",
+    "channel":"market_$symbol$_kline_[1min/5min/15min/30min/60min/1day/1week/1month]",
     "cb_id":"自定义"
            }
 }
@@ -24,7 +25,7 @@ __替换$symbol为tchbtc, ethbtc等相应币对__
 ```
 {
   "event_rep":"subed",
-  "channel":"market_$symbol_kline_[1min/5min/15min/30min/60min/1day/1week/1month]",
+  "channel":"market_$symbol$_kline_[1min/5min/15min/30min/60min/1day/1week/1month]",
   "cb_id":"原路返回",
   "ts":1506584998239,
   "status":"ok"
@@ -39,7 +40,7 @@ __替换$symbol为tchbtc, ethbtc等相应币对__
 
 ```
 {
-  "channel":"market_$symbol_kline_[1min/5min/15min/30min/60min/1day/1week/1month]",
+  "channel":"market_$symbol$_kline_[1min/5min/15min/30min/60min/1day/1week/1month]",
    "ts":1506584998239,//请求时间
    "tick":{
  	 "id":1506602880,//时间刻度起始值
