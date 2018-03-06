@@ -10,7 +10,7 @@
 | -------- | ---- | ------------- |
 | api_key  | 必填   | 平台分配的api key  |
 | order_id | 必填   | 订单ID          |
-| symbol   | 必填   | 市场标记，如：ethbtc |
+| symbol   | 必填   | 如，tchbtc, ethbtc |
 | time     | 必填   | 时间戳           |
 | sign     | 必填   | 签名            |
 
