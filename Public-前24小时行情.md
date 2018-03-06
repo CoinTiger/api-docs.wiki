@@ -1,5 +1,9 @@
 # 前24小时行情
 
+> NOTE
+>
+> 替换$symbol$为tchbtc, ethbtc等相应币对
+
 **请求**
 
  
@@ -8,7 +12,7 @@
 {
  "event":"sub",
  "params":{
- 	    "channel":"market_$base$quote_ticker",
+ 	    "channel":"market_$symbol$_ticker",
  	    "cb_id":"自定义"
  	  }
 }
@@ -23,7 +27,7 @@
 ```
 {
   "event_rep":"subed",
-  "channel":"market_$base$quote_ticker",
+  "channel":"market_$symbol$_ticker",
   "cb_id":"原路返回",
   "ts":1506584998239,
   "status":"ok"
@@ -38,7 +42,7 @@
 
 ```
 {
-	"channel":"market_$base$quote_ticker",//订阅的交易对行情$base$quote表示btckrw等
+	"channel":"market_$symbol$_ticker",
 	"ts":1506584998239,//请求时间
 	"tick":{
 		"id":1506584998,//冗余，无实际意义，时间戳
