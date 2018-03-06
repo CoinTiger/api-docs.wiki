@@ -14,7 +14,7 @@
 | volume           | 必填   | 购买数量（多义，复用字段） <br/>type=1:表示买卖数量<br/>type=2:买则表示总价格，卖表示总个数<br/>买卖限制user/me-用户信息 |
 | capital_password | 必填   | 资金密码，根据用户密码类型                            |
 | price            | 必填   | 委托单价：type=2：不需要此参数                       |
-| symbol           | 必填   | 市场标记，202201：eth/btc                      |
+| symbol           | 必填   | 如，tchbtc, ethbtc                      |
 | time             | 必填   | 时间戳                                      |
 | sign             | 必填   | 签名                                       |
 
