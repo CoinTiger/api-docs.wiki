@@ -1,7 +1,8 @@
 # K线行情
 
 > NOTE
-替换$symbol$为tchbtc, ethbtc等相应币对
+>
+> 替换$symbol$为tchbtc, ethbtc等相应币对
 
 **请求**
 
