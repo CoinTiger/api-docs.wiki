@@ -67,7 +67,7 @@
 
 - [获取资金状况](/cointiger/api-docs/wiki/Trading-获取资金状况)
 
-### 四、Public API接口(REST)
+### 四、Market API接口(REST)
 ```
 适用于CoinTiger.com
 ```
