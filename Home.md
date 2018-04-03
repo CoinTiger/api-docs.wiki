@@ -8,9 +8,13 @@
 
 ## 一、API请求地址
 
-  **rest api**  
+  **Trading rest api**  
 ```
    https://api.cointiger.com/exchange/trading/api
+```
+  **Market rest api**  
+```
+   https://api.cointiger.com/api/
 ```
 
  **wss api**<br/>
