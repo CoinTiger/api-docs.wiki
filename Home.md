@@ -63,3 +63,14 @@
 
 - [获取资金状况](/cointiger/api-docs/wiki/Trading-获取资金状况)
 
+### 四、Public API接口(REST)
+```
+适用于CoinTiger.com
+```
+- [前24小时行情](/cointiger/api-docs/wiki/REST-前24小时行情)
+
+- [深度盘口](/cointiger/api-docs/wiki/REST-深度盘口)
+
+- [K线历史数据](/cointiger/api-docs/wiki/REST-K线历史数据)
+
+- [成交历史数据](/cointiger/api-docs/wiki/REST-成交历史数据)
