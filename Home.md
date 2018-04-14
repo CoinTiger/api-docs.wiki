@@ -12,6 +12,10 @@
 ```
    https://api.cointiger.com/exchange/trading/api
 ```
+  **Market rest api**  
+```
+   https://api.cointiger.com/exchange/trading/api/market
+```
  **wss api**
 ```
    wss://api.cointiger.com/exchange-market/ws
