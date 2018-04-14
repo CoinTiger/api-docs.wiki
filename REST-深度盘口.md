@@ -14,7 +14,7 @@ NOTE
 | :------- | :------: | :----: | :---------------: | :----: | :--------------------------------- |
 | api_key  |   true   | String | 平台分配的api key |        |                                    |
 | symbol   |   true   | String |      交易对       |        | tchbtc, ethbtc,btcbitcny,eosbtc... |
-| type     |   true   | String |    Depth 类型     |        | 深度有3个维度，0、1、2             |
+| type     |   true   | String |    Depth 类型     |        | 深度有3个维度，"step0", "step1", "step2"             |
 
 ------
 
