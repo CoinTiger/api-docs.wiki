@@ -1,86 +1,101 @@
-# HOME
+- # HOME
 
-支持**所有在CoinTiger站**交易中的交易对
+  支持**所有在CoinTiger站**交易中的交易对
 
-域名：api.cointiger.com
+  域名：api.cointiger.com
 
-**注：CoinTiger API 请去官网 - 个人中心 - API管理 页面进行申请**
+  **注：CoinTiger API 请去官网 - 个人中心 - API管理 页面进行申请**
 
-## 一、API请求地址
+  ## 一、API请求地址
 
-**Trading rest api**  
-```
-   https://api.cointiger.com/exchange/trading/api
-```
-**Market rest api**  
-```
-   https://api.cointiger.com/exchange/trading/api/market
-```
-##### Market  detail api  (适用于行情展示平台使用)
+  **Trading rest api**  
+  ```
+     https://api.cointiger.com/exchange/trading/api
+  ```
+  **Market rest api**  
+  ```
+     https://api.cointiger.com/exchange/trading/api/market
+  ```
+  ##### Market  detail api  (适用于行情展示平台使用)
 
-```
-https://www.cointiger.com/exchange/api/public/market/detail (get)：
-```
+  ```
+  https://www.cointiger.com/exchange/api/public/market/detail (get)：
+  ```
 
-**wss api**
+  **wss api**
 
-```
-   wss://api.cointiger.com/exchange-market/ws
-```
+  ```
+     wss://api.cointiger.com/exchange-market/ws
+  ```
 
-  注：header必须携带参数
+    注：header必须携带参数
 
-  Language:语言；如zh_CN,en_US
+    Language:语言；如zh_CN,en_US
 
+  ------
 
+  ​
 
-## 二、获取24小时行情API（适用于行情展示平台使用）**获取币对**
+  ## 二、获取24小时行情REST API（适用于行情展示平台使用）
 
-- [前24小时行情](/cointiger/api-docs/wiki/前24小时行情-(适用于行情展示平台使用))
+  ```
+  适用于coinTiger.com
+  ```
 
-
-
-## 三、Public API接口
-
-
-```
-适用于coinTiger.com
-```
-### （1）Websocket API
-
-- [请求与订阅说明](/cointiger/api-docs/wiki/Public-请求与订阅说明)
-- [K线行情](/cointiger/api-docs/wiki/Public-K线行情)
-- [前24小时行情](/cointiger/api-docs/wiki/Public-前24小时行情)
-- [实时成交信息](/cointiger/api-docs/wiki/Public-实时成交信息)
-- [深度盘口](/cointiger/api-docs/wiki/Public-深度盘口)
-- [K线历史数据](/cointiger/api-docs/wiki/Public-K线历史数据)
-- [成交历史数据](/cointiger/api-docs/wiki/Public-成交历史数据)
-
-###  （2） REST API
-
-- [前24小时行情](/cointiger/api-docs/wiki/REST-前24小时行情)
-- [深度盘口](/cointiger/api-docs/wiki/REST-深度盘口)
-- [K线历史数据](/cointiger/api-docs/wiki/REST-K线历史数据)
-- [成交历史数据](/cointiger/api-docs/wiki/REST-成交历史数据)
+  - [前24小时行情](/cointiger/api-docs/wiki/前24小时行情-(适用于行情展示平台使用))
 
 
+  ------
 
-### 四、Trading API接口（https）
+  ​
 
-```
-适用于coinTiger.com （API调用次数限制为每秒6次）
-```
-- [交易API签名规则](/cointiger/api-docs/wiki/Trading-API-签名规则)
 
-- [创建订单](/cointiger/api-docs/wiki/Trading-创建订单)
+  ## 三、Public API接口
 
-- [获取当前委托](/cointiger/api-docs/wiki/Trading-获取当前委托)
 
-- [取消订单](/cointiger/api-docs/wiki/Trading-取消订单)
+  ```
+  适用于coinTiger.com
+  ```
+  ### （1）Websocket API
 
-- [获取历史委托](/cointiger/api-docs/wiki/Trading-获取历史委托)
+  - [请求与订阅说明](/cointiger/api-docs/wiki/Public-请求与订阅说明)
+  - [K线行情](/cointiger/api-docs/wiki/Public-K线行情)
+  - [前24小时行情](/cointiger/api-docs/wiki/Public-前24小时行情)
+  - [实时成交信息](/cointiger/api-docs/wiki/Public-实时成交信息)
+  - [深度盘口](/cointiger/api-docs/wiki/Public-深度盘口)
+  - [K线历史数据](/cointiger/api-docs/wiki/Public-K线历史数据)
+  - [成交历史数据](/cointiger/api-docs/wiki/Public-成交历史数据)
 
-- [获取成交记录](/cointiger/api-docs/wiki/Trading-获取成交记录)
+  ###  （2） REST API
 
-- [获取资金状况](/cointiger/api-docs/wiki/Trading-获取资金状况)
+  - [前24小时行情](/cointiger/api-docs/wiki/REST-前24小时行情)
+  - [深度盘口](/cointiger/api-docs/wiki/REST-深度盘口)
+  - [K线历史数据](/cointiger/api-docs/wiki/REST-K线历史数据)
+  - [成交历史数据](/cointiger/api-docs/wiki/REST-成交历史数据)
+
+
+  ------
+
+  ​
+
+
+  ### 四、Trading API接口（https）
+
+  ```
+  适用于coinTiger.com （API调用次数限制为每秒6次）
+  ```
+  - [交易API签名规则](/cointiger/api-docs/wiki/Trading-API-签名规则)
+
+  - [创建订单](/cointiger/api-docs/wiki/Trading-创建订单)
+
+  - [获取当前委托](/cointiger/api-docs/wiki/Trading-获取当前委托)
+
+  - [取消订单](/cointiger/api-docs/wiki/Trading-取消订单)
+
+  - [获取历史委托](/cointiger/api-docs/wiki/Trading-获取历史委托)
+
+  - [获取成交记录](/cointiger/api-docs/wiki/Trading-获取成交记录)
+
+  - [获取资金状况](/cointiger/api-docs/wiki/Trading-获取资金状况)
+
 
