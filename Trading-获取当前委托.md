@@ -2,7 +2,7 @@
 
 # 获取当前委托
 
-**/api/order/new  (GET) : 包括未成交和正在成交的委托**
+**{Trading_Macro}/api/order/new  (GET) : 包括未成交和正在成交的委托**
 
  **请求参数**
 
