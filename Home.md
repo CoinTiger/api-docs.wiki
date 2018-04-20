@@ -14,7 +14,7 @@
   ```
   **Market rest api**  
   ```
-     https://api.cointiger.com/exchange/trading/api/market
+     Market_Macro = https://api.cointiger.com/exchange/trading/api/market
   ```
   ##### Market  detail api  (适用于行情展示平台使用)
 
