@@ -1,6 +1,6 @@
 # [深度盘口]()
 
-#### [GET /market/depth 获取 Market Depth 数据]()
+#### [GET {Market_Macro}/market/depth 获取 Market Depth 数据]()
 
 NOTE
 
