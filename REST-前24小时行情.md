@@ -1,6 +1,6 @@
 # [前24小时行情]()
 
-#### [GET /market/detail 获取 Market Detail 24小时成交量数据]()
+#### [GET {Market_Macro}/market/detail 获取 Market Detail 24小时成交量数据]()
 
 NOTE
 
