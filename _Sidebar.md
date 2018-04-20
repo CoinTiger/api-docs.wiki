@@ -48,3 +48,5 @@
 - [K线历史数据](/cointiger/api-docs/wiki/REST-K线历史数据)
 
 - [成交历史数据](/cointiger/api-docs/wiki/REST-成交历史数据)
+
+- [成交历史数据-适用于行情展示平台使用](/cointiger/api-docs/wiki/前24小时行情-(适用于行情展示平台使用))
