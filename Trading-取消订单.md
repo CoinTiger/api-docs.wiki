@@ -2,7 +2,7 @@
 
 # 取消订单
 
-**/api/order  (DELETE)**
+**{Trading_Macro}/api/order  (DELETE)**
 
  **请求参数**
 
