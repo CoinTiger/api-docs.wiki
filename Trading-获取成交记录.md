@@ -2,7 +2,7 @@
 
 # 获取成交记录
 
-**/api/order/trade  (GET) : 有成交的订单**
+**{Trading_Macro}/api/order/trade  (GET) : 有成交的订单**
 
  **请求参数**
 
