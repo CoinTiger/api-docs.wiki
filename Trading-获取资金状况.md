@@ -2,7 +2,7 @@
 
 # 获取资金状况
 
-**/api/user/balance  (GET)**
+**{Trading_Macro}/api/user/balance  (GET)**
 
  **请求参数**
 
