@@ -1,6 +1,6 @@
 # [成交历史数据]()
 
-#### [GET /market/history/trade 批量获取最近的交易记录]()
+#### [GET {Market_Macro}/market/history/trade 批量获取最近的交易记录]()
 
 NOTE
 
