@@ -1,6 +1,6 @@
 # [K线历史数据]()
 
-#### [GET /market/history/kline 获取K线数据]()
+#### [GET {Market_Macro}/market/history/kline 获取K线数据]()
 
 NOTE
 
