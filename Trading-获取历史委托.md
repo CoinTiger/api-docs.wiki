@@ -2,7 +2,7 @@
 
 # 获取历史委托
 
-**/api/order/history  (GET) : 包括已成交，撤销，撤销部分**
+**{Trading_Macro}/api/order/history  (GET) : 包括已成交，撤销，撤销部分**
 
  **请求参数**
 
