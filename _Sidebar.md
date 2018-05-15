@@ -20,7 +20,7 @@
 
 - [成交历史数据](/cointiger/api-docs/wiki/Public-成交历史数据)
 
-### (private)Trading API接口（https）
+### Private Trading API接口（https）
 
 ```
 适用于CoinTiger.com
@@ -39,7 +39,7 @@
 
 - [获取资金状况](/cointiger/api-docs/wiki/Trading-获取资金状况)
 
-## (public) Market API接口(REST)
+## Public Market API接口(REST)
 ```
 适用于CoinTiger.com
 ```
