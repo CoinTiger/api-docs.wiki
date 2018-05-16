@@ -32,15 +32,11 @@
 
 - [批量撤销订单](/cointiger/api-docs/wiki/批量撤销订单-（v2-版本）)
 
-- [查询cointiger站支持的所有币种](/cointiger/api-docs/wiki/查询cointiger站支持的所有币种-（v2-版本）)
-
 - [查询当前委托、历史委托](/cointiger/api-docs/wiki/查询当前委托、历史委托-（v2-版本）)
 
 - [查询当前成交、历史成交](/cointiger/api-docs/wiki/查询当前成交、历史成交（v2-版本）)
 
 - [查询某个订单的成交明细](/cointiger/api-docs/wiki/查询某个订单的成交明细-（v2-版本）)
-
-- [查询系统当前时间](/cointiger/api-docs/wiki/查询系统当前时间-（v2-版本）)
 
 ### Private Trading API接口（https）
 
@@ -74,3 +70,7 @@
 - [成交历史数据](/cointiger/api-docs/wiki/REST-成交历史数据)
 
 - [成交历史数据-(适用于行情展示平台使用)](/cointiger/api-docs/wiki/前24小时行情-(适用于行情展示平台使用))
+
+- [查询系统当前时间](/cointiger/api-docs/wiki/查询系统当前时间-（v2-版本）)
+
+- [查询cointiger站支持的所有币种](/cointiger/api-docs/wiki/查询cointiger站支持的所有币种-（v2-版本）)
