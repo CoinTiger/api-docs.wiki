@@ -1,3 +1,12 @@
+## Public API接口(rest)
+
+
+```
+适用于CoinTiger.com
+```
+
+
+
 ## Public API接口(websocket)
 
 
