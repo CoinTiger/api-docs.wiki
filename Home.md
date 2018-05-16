@@ -73,7 +73,7 @@
   - [K线历史数据](/cointiger/api-docs/wiki/Public-K线历史数据)
   - [成交历史数据](/cointiger/api-docs/wiki/Public-成交历史数据)
 
-### （2)  v2-版本 REST API(建议使用)  
+### （2)  v2-版本 REST API 
  - [查询系统当前时间](/cointiger/api-docs/wiki/查询系统当前时间-（v2-版本）)
  - [查询cointiger站支持的所有币种](/cointiger/api-docs/wiki/查询cointiger站支持的所有币种-（v2-版本）)
 
