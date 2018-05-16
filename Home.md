@@ -88,7 +88,7 @@
 
 ------
 
-### 四、v2版本 - Trading API接口 （https）
+### 四、v2版本 - Trading API接口 （https）(建议使用) 
 
 ```
 适用于coinTiger.com （API调用次数限制为每秒6次）
