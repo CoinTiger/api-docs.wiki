@@ -12,7 +12,6 @@ NOTE
 
 | 参数名称 | 是否必须 | 类型    |       描述        | 默认值 | 取值范围                                           |
 | :------- | :------: | :------ | :---------------: | :----: | :------------------------------------------------- |
-| api_key  |   true   | String  | 平台分配的api key |        |                                                    |
 | symbol   |   true   | String  |      交易对       |        | tchbtc, ethbtc,btcbitcny,eosbtc                    |
 | period   |   true   | String  |      K线类型      |        | 1min,5min,15min,30min<br />60min,1day,1week,1month |
 | size     |  false   | Integer |     获取数量      |  150   | [1,2000]                                           |
