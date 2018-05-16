@@ -21,7 +21,7 @@
 - [成交历史数据](/cointiger/api-docs/wiki/Public-成交历史数据)
 
 
-### (v2版本)Private Trading API接口（https）
+### Private Trading API接口（https）(v2版本)
 
 ```
 适用于CoinTiger.com
