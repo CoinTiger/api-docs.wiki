@@ -26,7 +26,7 @@
 ```
 适用于CoinTiger.com
 ```
-
+- [交易API签名规则](/cointiger/api-docs/wiki/下单-（v2版本）)
 
 ### Private Trading API接口（https）
 
