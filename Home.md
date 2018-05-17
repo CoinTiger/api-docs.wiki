@@ -8,7 +8,7 @@
 
   ## 一、API请求地址
 
-  **Trading rest v2 api** (新版本)
+  **Trading rest v2 api ** (新版本)
 
   ```
      Trading_Macro_v2 = https://api.cointiger.com/exchange/trading/api/v2
@@ -43,21 +43,10 @@
 
   ​
 
-  ## 二、获取24小时行情REST API（适用于行情展示平台使用）
-
-  ```
-  适用于coinTiger.com （API调用次数限制为每秒6次）
-  ```
-
-  - [前24小时行情](/cointiger/api-docs/wiki/前24小时行情-(适用于行情展示平台使用))
 
 
-------
 
-  
-
-
-  ## 三、Public API接口
+  ## 二、Public API接口
 
 
   ```
@@ -88,7 +77,7 @@
 
 ------
 
-### 四、v2版本 - Trading API接口 （https）
+### 三、v2版本 - Trading API接口 （https）
 
 ```
 适用于coinTiger.com （API调用次数限制为每秒6次）
@@ -101,7 +90,7 @@
 - [查询某个订单详情](/cointiger/api-docs/wiki/查询某个订单详情-（v2-版本）)
 - [批量撤销订单](/cointiger/api-docs/wiki/批量撤销订单-（v2-版本）)
 
-  ### 五、Trading API接口（https）
+  ### 四、Trading API接口（https）
 
   ```
   适用于coinTiger.com （API调用次数限制为每秒6次）
@@ -114,3 +103,11 @@
   - [获取成交记录](/cointiger/api-docs/wiki/Trading-获取成交记录)
   - [获取资金状况](/cointiger/api-docs/wiki/Trading-获取资金状况)
 
+
+## 五、获取24小时行情REST API（适用于行情展示平台使用）
+
+```
+适用于coinTiger.com （API调用次数限制为每秒6次）
+```
+
+- [前24小时行情](/cointiger/api-docs/wiki/前24小时行情-(适用于行情展示平台使用))
