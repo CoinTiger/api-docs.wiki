@@ -59,7 +59,7 @@
   - [K线历史数据](/cointiger/api-docs/wiki/Public-K线历史数据)
   - [成交历史数据](/cointiger/api-docs/wiki/Public-成交历史数据)
 
-#### （2)  v2-版本 REST API  
+#### （2)  v2-版本 REST API(建议使用)  
  - [查询系统当前时间](/cointiger/api-docs/wiki/查询系统当前时间-（v2-版本）)
  - [查询cointiger站支持的所有币种](/cointiger/api-docs/wiki/查询cointiger站支持的所有币种-（v2-版本）)
 
@@ -98,11 +98,19 @@
   ```
   适用于coinTiger.com （API调用次数限制为每秒6次）
   ```
-  - [交易API签名规则](/cointiger/api-docs/wiki/Trading-API-签名规则)
-  - [创建订单](/cointiger/api-docs/wiki/Trading-创建订单)
-  - [获取当前委托](/cointiger/api-docs/wiki/Trading-获取当前委托)
-  - [取消订单](/cointiger/api-docs/wiki/Trading-取消订单)
-  - [获取历史委托](/cointiger/api-docs/wiki/Trading-获取历史委托)
-  - [获取成交记录](/cointiger/api-docs/wiki/Trading-获取成交记录)
-  - [获取资金状况](/cointiger/api-docs/wiki/Trading-获取资金状况)
+  ​
+
+- [交易API签名规则](/cointiger/api-docs/wiki/Trading-API-签名规则)
+
+ - [创建订单](/cointiger/api-docs/wiki/Trading-创建订单)
+
+ - [获取当前委托](/cointiger/api-docs/wiki/Trading-获取当前委托)
+
+ - [取消订单](/cointiger/api-docs/wiki/Trading-取消订单)
+
+ - [获取历史委托](/cointiger/api-docs/wiki/Trading-获取历史委托)
+
+ - [获取成交记录](/cointiger/api-docs/wiki/Trading-获取成交记录)
+
+ - [获取资金状况](/cointiger/api-docs/wiki/Trading-获取资金状况)
 
