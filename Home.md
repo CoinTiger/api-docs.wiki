@@ -7,9 +7,14 @@
   **注：CoinTiger API 请去官网 - 个人中心 - API管理 页面进行申请**
 
   ## 一、API请求地址
+
+  **Trading rest v2 api ** (新版本)
+
+  ```
+     Trading_Macro_v2 = https://api.cointiger.com/exchange/trading/api/v2
   ```
 
-  **Trading rest api** 
+  **Trading rest api**  (旧版本)
 
   ```
      Trading_Macro = https://api.cointiger.com/exchange/trading/api
@@ -68,6 +73,9 @@
   - [K线历史数据](/cointiger/api-docs/wiki/Public-K线历史数据)
   - [成交历史数据](/cointiger/api-docs/wiki/Public-成交历史数据)
 
+### （2)  v2-版本 REST API(建议使用)  
+ - [查询系统当前时间](/cointiger/api-docs/wiki/查询系统当前时间-（v2-版本）)
+ - [查询cointiger站支持的所有币种](/cointiger/api-docs/wiki/查询cointiger站支持的所有币种-（v2-版本）)
 
 
   ###  （3） REST API
@@ -80,6 +88,18 @@
 
 ------
 
+### 四、v2版本 - Trading API接口 （https）
+
+```
+适用于coinTiger.com （API调用次数限制为每秒6次）
+```
+
+- [创建订单](/cointiger/api-docs/wiki/创建订单-（v2版本）)
+- [查询当前委托、历史委托](/cointiger/api-docs/wiki/查询当前委托、历史委托-（v2-版本）)
+- [查询当前成交、历史成交](/cointiger/api-docs/wiki/查询当前成交、历史成交（v2-版本）)
+- [查询某个订单的成交明细](/cointiger/api-docs/wiki/查询某个订单的成交明细-（v2-版本）)
+- [查询某个订单详情](/cointiger/api-docs/wiki/查询某个订单详情-（v2-版本）)
+- [批量撤销订单](/cointiger/api-docs/wiki/批量撤销订单-（v2-版本）)
 
   ### 五、Trading API接口（https）
 
