@@ -98,8 +98,6 @@
   ```
   适用于coinTiger.com （API调用次数限制为每秒6次）
   ```
-  ​
-
 - [交易API签名规则](/cointiger/api-docs/wiki/Trading-API-签名规则)
 
  - [创建订单](/cointiger/api-docs/wiki/Trading-创建订单)
