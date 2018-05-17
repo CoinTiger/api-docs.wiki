@@ -7,14 +7,9 @@
   **注：CoinTiger API 请去官网 - 个人中心 - API管理 页面进行申请**
 
   ## 一、API请求地址
-
-  **Trading rest v2 api ** (新版本)
-
-  ```
-     Trading_Macro_v2 = https://api.cointiger.com/exchange/trading/api/v2
   ```
 
-  **Trading rest api**  (旧版本)
+  **Trading rest api** 
 
   ```
      Trading_Macro = https://api.cointiger.com/exchange/trading/api
