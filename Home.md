@@ -1,4 +1,3 @@
-- # HOME
 支持所有在CoinTiger站交易中的交易对
 
 域名：api.cointiger.com
