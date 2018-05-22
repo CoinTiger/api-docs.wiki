@@ -4,6 +4,7 @@
   支持**所有在CoinTiger站**交易中的交易对
 
   域名：api.cointiger.com
+  备用域名：api.cointiger.pro
 
   **注：CoinTiger API 请去官网 - 个人中心 - API管理 页面进行申请**
 
