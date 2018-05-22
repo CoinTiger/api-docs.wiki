@@ -1,12 +1,14 @@
 - # HOME
-  **如调用API时发现被拦截，说明已触碰我们的安全机制，请联系我们添加白名单。**
+支持所有在CoinTiger站交易中的交易对
 
-  支持**所有在CoinTiger站**交易中的交易对
+域名：api.cointiger.com
 
-  域名：api.cointiger.com
-  备用域名：api.cointiger.pro
+备用域名：api.cointiger.pro
 
-  **注：CoinTiger API 请去官网 - 个人中心 - API管理 页面进行申请**
+注：CoinTiger API 请去官网 - 个人中心 - API管理 页面进行申请
+
+如调用API时发现被拦截，说明已触碰我们的安全机制，请联系我们添加白名单
+
 
   ### 一、API请求地址
 
