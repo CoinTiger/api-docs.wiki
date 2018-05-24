@@ -38,7 +38,7 @@
 
 - [查询某个订单的成交明细](/cointiger/api-docs/wiki/查询某个订单的成交明细-（v2-版本）)
 
-- [查询某个订单详情](/cointiger/api-docs/wiki/查询某个订单的成交明细-（v2-版本）)
+- [查询某个订单详情](/cointiger/api-docs/wiki/查询某个订单详情-（v2-版本）)
 
 ### Private Trading API接口（https）
 
