@@ -21,8 +21,10 @@ currency list
             {
                 "baseCurrency": "btc",     // 基础币种
                 "quoteCurrency": "bitcny", // 计价币种
-                "pricePrecision": 2,       // 价格精度位数（0为个位）
-                "amountPrecision": 4,      // 数量精度位数（0为个位）
+                "marketBuyNumberPrecision": 2,//价市价买数量位数（0为个位）
+                "marketSellNumberPrecision": 4,//价市价卖数量位数（0为个位）
+                "limitNumberPrecision": 4,  //限价数量精度位数（0为个位）
+                "limitPricePrecision": 2,   //限价价格精度位数（0为个位）
                 "withdrawFeeMin": 0.0005,  // 提币手续费最小值
                 "withdrawFeeMax": 0.005,   // 提币手续费最大值
                 "withdrawOneMin": 0.01,    // 单笔提现最小限制
