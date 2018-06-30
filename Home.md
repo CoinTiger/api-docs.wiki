@@ -96,7 +96,7 @@
 
 - [批量撤销订单](/cointiger/api-docs/wiki/批量撤销订单-（v2-版本）)
 
-  ### 四、Trading API接口（https）
+### 四、Trading API接口（https）
 
   ```
   适用于coinTiger.com （API调用次数限制为每秒6次）
