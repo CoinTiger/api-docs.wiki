@@ -20,7 +20,7 @@
   **Trading rest api**  (旧版本)
 
   ```
-     Trading_Macro = https://api.cointiger.com/exchange/trading/api
+     Trading_Macro = https://api.cointiger.com/exchange/trading
   ```
   **Market rest api**  
   ```
