@@ -14,28 +14,28 @@
   **Trading rest v2 api** (新版本)
 
   ```
-     Trading_Macro_v2 = https://api.cointiger.com/exchange/trading/api/v2
+     Trading_Macro_v2 = https://api.cointiger.pro/exchange/trading/api/v2
   ```
 
   **Trading rest api**  (旧版本)
 
   ```
-     Trading_Macro = https://api.cointiger.com/exchange/trading
+     Trading_Macro = https://api.cointiger.pro/exchange/trading
   ```
   **Market rest api**  
   ```
-     Market_Macro = https://api.cointiger.com/exchange/trading/api/market
+     Market_Macro = https://api.cointiger.pro/exchange/trading/api/market
   ```
   ##### Market  detail api  (适用于行情展示平台使用)
 
   ```
-  https://www.cointiger.com/exchange/api/public/market/detail (get)：
+  https://www.cointiger.pro/exchange/api/public/market/detail (get)：
   ```
 
   **wss api**
 
   ```
-     wss://api.cointiger.com/exchange-market/ws
+     wss://api.cointiger.pro/exchange-market/ws
   ```
 
     注：header必须携带参数
@@ -50,7 +50,7 @@
 
 
   ```
-  适用于coinTiger.com ，（rest API调用次数限制为每秒6次）
+  适用于coinTiger.pro ，（rest API调用次数限制为每秒6次）
   ```
   #### （1）Websocket API
 
@@ -81,7 +81,7 @@
 ###     三、v2版本 - Trading API接口 （https）
 
 ```
- 适用于coinTiger.com （API调用次数限制为每秒6次）
+ 适用于coinTiger.pro （API调用次数限制为每秒6次）
 ```
 
 - [创建订单](/cointiger/api-docs/wiki/创建订单-（v2版本）)
@@ -99,7 +99,7 @@
 ### 四、Trading API接口（https）
 
   ```
-  适用于coinTiger.com （API调用次数限制为每秒6次）
+  适用于coinTiger.pro （API调用次数限制为每秒6次）
   ```
 - [交易API签名规则](/cointiger/api-docs/wiki/Trading-API-签名规则)
 
