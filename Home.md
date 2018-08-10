@@ -50,7 +50,7 @@
 
 
   ```
-  适用于coinTiger.pro ，（rest API调用次数限制为每秒6次）
+  适用于coinTiger.pro ，coinTiger.com（rest API调用次数限制为每秒6次）
   ```
   #### （1）Websocket API
 
@@ -81,7 +81,7 @@
 ###     三、v2版本 - Trading API接口 （https）
 
 ```
- 适用于coinTiger.pro （API调用次数限制为每秒6次）
+ 适用于coinTiger.pro ，coinTiger.com （API调用次数限制为每秒6次）
 ```
 
 - [创建订单](/cointiger/api-docs/wiki/创建订单-（v2版本）)
@@ -99,7 +99,7 @@
 ### 四、Trading API接口（https）
 
   ```
-  适用于coinTiger.pro （API调用次数限制为每秒6次）
+  适用于coinTiger.pro ，coinTiger.com （API调用次数限制为每秒6次）
   ```
 - [交易API签名规则](/cointiger/api-docs/wiki/Trading-API-签名规则)
 
