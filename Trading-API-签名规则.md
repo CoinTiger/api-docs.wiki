@@ -12,7 +12,7 @@
 
     2)    分配给用户的apikey和apisecret为加密秘钥，请安全保存
 
-    3)    sign的生成规则：sign=HMAC-SHA512(key1+value1+key2+value2+secret)
+    3)    sign的生成规则：sign=HMAC-SHA512(param1+value1+param2+value2+secret)
 
     4)    所有参数的key按字母升序排列，为避免排序问题，key只能使用小写字母及"_"，并且"_"的排序在“z”之前，“”的排序"_"在“_”之前，生成sign时，需先按key排序后，按上述方法加密，同时替换掉所有空格
 
