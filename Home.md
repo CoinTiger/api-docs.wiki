@@ -41,6 +41,8 @@
     注：header必须携带参数
 
     Language:语言；如zh_CN,en_US
+    User-Agent:Mozilla/5.0(Macintosh;U;IntelMacOSX10_6_8;en-us)AppleWebKit/534.50(KHTML,likeGecko)Version/5.1Safari/534.50
+    Referer:https://api.cointiger.pro
 
   ------
 
