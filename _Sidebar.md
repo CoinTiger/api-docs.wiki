@@ -26,7 +26,7 @@
 ```
 适用于CoinTiger.com
 ```
-- [交易API签名规则](/cointiger/api-docs/wiki/Trading-API-签名规则)
+- [交易API签名规则](/cointiger/api-docs/wiki/签名认证)
 
 - [创建订单](/cointiger/api-docs/wiki/创建订单-（v2版本）)
 
@@ -45,7 +45,7 @@
 ```
 适用于CoinTiger.com
 ```
-- [交易API签名规则](/cointiger/api-docs/wiki/Trading-API-签名规则)
+- [交易API签名规则](/cointiger/api-docs/wiki/签名认证)
 
 - [创建订单](/cointiger/api-docs/wiki/Trading-创建订单)
 
