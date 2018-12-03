@@ -13,7 +13,7 @@ NOTE
 | 参数名称 | 是否必须 |  类型  |       描述        | 默认值 | 取值范围                           |
 | :------- | :------: | :----: | :---------------: | :----: | :--------------------------------- |
 | symbol   |   true   | String |      交易对       |        | tchbtc, ethbtc,btcbitcny,eosbtc... |
-| type     |   true   | String |    Depth 类型     |        | 深度有3个维度，"step0", "step1", "step2"             |
+| type     |   true   | String |    Depth 类型     |        | 深度有3个维度(代表价格精度小数位)，"step0", "step1", "step2"             |
 
 ------
 
