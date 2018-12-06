@@ -1,6 +1,6 @@
 
 
-# 获取成交记录
+# 获取成交记录 （推荐使用V2版本）
 
 **{Trading_Macro}/api/order/trade  (GET) : 有成交的订单**
 
