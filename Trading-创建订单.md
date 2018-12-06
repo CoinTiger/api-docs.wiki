@@ -1,6 +1,6 @@
 
 
-# 创建订单
+# 创建订单 （推荐使用V2版本）
 
 **{Trading_Macro}/api/order  (POST)**
 
