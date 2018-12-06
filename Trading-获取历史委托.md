@@ -1,6 +1,6 @@
 
 
-# 获取历史委托
+# 获取历史委托 （推荐使用V2版本）
 
 **{Trading_Macro}/api/order/history  (GET) : 包括已成交，撤销，撤销部分**
 
