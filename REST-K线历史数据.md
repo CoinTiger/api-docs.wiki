@@ -51,7 +51,7 @@ data 说明:
 请求响应示例:
 
 ```
-/* GET /api/market/history/kline?api_key=110311001&symbol=btcbitcny&period=1day&size=200 */
+/* GET /api/market/history/kline?symbol=btcbitcny&period=1day&size=200 */
 
 {
     "code": "0",
@@ -72,7 +72,7 @@ data 说明:
     }
 }
 
-/* GET /api/market/history/kline?api_key=110311001&symbol=btcbitcny&period=1day&size=200 */
+/* GET /api/market/history/kline?symbol=btcbitcny&period=1day&size=200 */
 {
     "code": "2",
     "msg": "您已超出API调用次数限制",
@@ -81,28 +81,21 @@ data 说明:
     "data": null
 }
 
-/* GET /api/market/history/kline?api_key=not-exist&symbol=btcbitcny&period=1day&size=200 */
-{
-    "code": "2",
-    "msg": "api_key 不能为空",
-    "data": null
-}
-
-/* GET /api/market/history/kline?api_key=110311001&symbol=not-exist&period=1day&size=200 */
+/* GET /api/market/history/kline?symbol=not-exist&period=1day&size=200 */
 {
     "code": "2",
     "msg": "symbol 不能为空",
     "data": null
 }
 
-/* GET /api/market/history/kline?api_key=110311001&symbol=btcbitcny&period=not-exist&size=200 */
+/* GET /api/market/history/kline?symbol=btcbitcny&period=not-exist&size=200 */
 {
     "code": "2",
     "msg": "period 不能为空",
     "data": null
 }
 
-/*GET /api/market/history/kline?api_key=110311001&symbol=btcbitcny&period=1day&size=not-exist */
+/*GET /api/market/history/kline?symbol=btcbitcny&period=1day&size=not-exist */
 {
     "code": "2",
     "msg": "size 请求参数不合法", //参数范围: [1,2000]
