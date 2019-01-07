@@ -70,28 +70,21 @@ tick 说明:
     }
 }
 
-/* GET /api/market/depth?api_key=100310001&symbol=btcbitcny&type=step0 */
+/* GET /api/market/depth?symbol=btcbitcny&type=step0 */
 {
     "code": "2",
     "msg": "您已超出API调用次数限制",
     "data": null
 }
 
-/* GET /api/market/depth?api_key=not-exist&symbol=btcbitcny&type=step0 */
-{
-    "code": "2",
-    "msg": "api_key 不能为空",
-    "data": null
-}
-
-/* GET /api/market/depth?api_key=100310001&symbol=not-exist&type=step0 */
+/* GET /api/market/depth?symbol=not-exist&type=step0 */
 {
     "code": "2",
     "msg": "symbol 不能为空",
     "data": null
 }
 
-/* GET /api/market/depth?api_key=100310001&symbol=btcbitcny&type=not-exist */
+/* GET /api/market/depth?symbol=btcbitcny&type=not-exist */
 {
     "code": "2",
     "msg": "type 请求参数不合法", // 参数范围[step0,step1,step2]
