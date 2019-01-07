@@ -95,7 +95,7 @@ data 说明:
     "data": null
 }
 
-/*GET /api/market/history/kline?symbol=btcbitcny&period=1day&size=not-exist */
+/*GET /api/market/history/kline?symbol=btcbitcny&period=1day&size=3000 */
 {
     "code": "2",
     "msg": "size 请求参数不合法", //参数范围: [1,2000]
