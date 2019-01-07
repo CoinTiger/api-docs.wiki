@@ -46,7 +46,7 @@ tick 说明:
 请求响应示例:
 
 ```
-/* GET /api/market/detail?api_key=101311001&symbol=btcbitcny
+/* GET /api/market/detail?symbol=btcbitcny
 {
     "code": "0",
     "msg": "suc",
@@ -67,21 +67,14 @@ tick 说明:
     }
 }
 
-/* GET /api/market/detail?api_key=101311001&symbol=btcbitcny
+/* GET /api/market/detail?symbol=btcbitcny
 {
     "code": "2",
     "msg": "您已超出API调用次数限制",
     "data": null
 }
 
-/* GET /api/market/detail?api_key=not-exist&symbol=btcbitcny
-{
-    "code": "2",
-    "msg": "api_key 不能为空",
-    "data": null
-}
-
-/* GET /api/market/detail?api_key=101311001&symbol=not-exist
+/* GET /api/market/detail?symbol=not-exist
 {
     "code": "2",
     "msg": "symbol 不能为空",
