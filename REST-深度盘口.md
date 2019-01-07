@@ -44,7 +44,7 @@ tick 说明:
 请求响应示例:
 
 ```
-/* GET /api/market/depth?api_key=100310001&symbol=btcbitcny&type=step0 */
+/* GET /api/market/depth?symbol=btcbitcny&type=step0 */
 {
     "code": "0",
     "msg": "suc",
