@@ -51,7 +51,7 @@ data 说明:
 请求响应示例:
 
 ```
-/* GET /api/market/history/trade?api_key=100310001&symbol=btcbitcny&size=200
+/* GET /api/market/history/trade?symbol=btcbitcny&size=200
 {
     "code": "0",
     "msg": "suc",
@@ -81,28 +81,21 @@ data 说明:
     }
 }
 
-/* GET /api/market/history/trade?api_key=110311001&symbol=btcbitcny&size=200
+/* GET /api/market/history/trade?symbol=btcbitcny&size=200
 {
     "code": "2",
     "msg": "您已超出API调用次数限制",
     "data": null
 }
 
-/* GET /api/market/history/trade?api_key=not-exist&symbol=btcbitcny&size=200
-{
-    "code": "2",
-    "msg": "api_key 不能为空",
-    "data": null
-}
-
-/* GET /api/market/history/trade?api_key=110311001&symbol=not-exist&size=200
+/* GET /api/market/history/trade?symbol=not-exist&size=200
 {
     "code": "2",
     "msg": "symbol 不能为空",
     "data": null
 }
 
-/* GET /api/market/history/trade?api_key=110311001&symbol=not-exist&size=not-exist
+/* GET /api/market/history/trade?symbol=btcbitcny&size=3000
 {
     "code": "2",
     "msg": "size 请求参数不合法", //参数范围: [1,2000]
