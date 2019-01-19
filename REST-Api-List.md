@@ -21,7 +21,7 @@ Private Trading API使用时，需要使用在CoinTiger申请的Api key和Secret
 | 功能                   | API                                        | 详情                                                         |
 | ---------------------- | ------------------------------------------ | ------------------------------------------------------------ |
 | 创建订单               | POST {Trading_Macro_v2}/order              | [查看](/cointiger/api-docs/wiki/创建订单-（v2版本）)         |
-| 批量取消订单           | POST {Trading_Macro_v2}/order/batch_cancel | [查看]()                                                     |
+| 批量取消订单           | POST {Trading_Macro_v2}/order/batch_cancel | [查看](/cointiger/api-docs/wiki/批量撤销订单-（v2-版本）)                                                     |
 | 查询当前委托和历史委托 | GET {Trading_Macro_v2}/order/orders        | [查看](/cointiger/api-docs/wiki/查询当前委托、历史委托-（v2-版本）) |
 | 查询当前成交和历史成交 | GET {Trading_Macro_v2}/order/match_results | [查看](/cointiger/api-docs/wiki/查询当前成交、历史成交（v2-版本）) |
 | 查询成交明细           | GET {Trading_Macro_v2}/order/make_detail   | [查看](/cointiger/api-docs/wiki/查询某个订单的成交明细-（v2-版本）) |
