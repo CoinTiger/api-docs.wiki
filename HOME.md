@@ -60,7 +60,7 @@ Websocket
    Referer : https://api.cointiger.com
 ```
 
-​                Private Trading Api需要做签名，Public Api不需要， [ Private Trading API签名规则](cointiger/api-docs/wiki/签名认证)
+​                Private Trading Api需要做签名，Public Api不需要， [ Private Trading API签名规则](/cointiger/api-docs/wiki/签名认证)
 
    Websocket：
 
