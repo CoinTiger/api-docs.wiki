@@ -1,5 +1,3 @@
-# REST Api List
-
 CoinTiger REST API有两种权限，行情和交易。
 
 ### Public API
