@@ -2,7 +2,7 @@
 
 Private Trading API
 
-Private Trading API使用时，需要使用在CoinTiger申请的Api key和Secret进行签名， [ 签名规则](cointiger/api-docs/wiki/签名认证)。
+Private Trading API使用时，需要使用在CoinTiger申请的Api key和Secret进行签名， [ 签名规则](/cointiger/api-docs/wiki/签名认证)。
 
 | 功能         | API                                              | 详情 |
 | ------------ | ------------------------------------------------ | ---- |
