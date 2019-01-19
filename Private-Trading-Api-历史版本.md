@@ -1,5 +1,3 @@
-## Private Trading Api 历史版本
-
 由于CoinTiger Private Trading Api做过版本升级，此页面内容面向曾经使用v1版本用户。新用户可以直接使用最新版本，点击查看最新版本Private Trading Api。（tips，超链点击跳转到REST Api List页面）
 
 Private Trading API
