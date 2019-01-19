@@ -4,8 +4,8 @@ CoinTiger为用户提供了稳定而实用的API接口，可实现获取行情�
 
 | 请求类型  | 访问地址                                                     | 适用功能   |
 | --------- | ------------------------------------------------------------ | ---------- |
-| https     | Trading_Macro_v2 = https://api.cointiger.pro/exchange/trading/api/v2 | 交易新版本 |
-| https     | Trading_Macro = https://api.cointiger.pro/exchange/trading   | 交易老版本 |
+| https     | Trading_Macro_v2 = https://api.cointiger.pro/exchange/trading/api/v2 | 交易V2版本 |
+| https     | Trading_Macro = https://api.cointiger.pro/exchange/trading   | 交易V1版本 |
 | https     | Market_Macro = https://api.cointiger.pro/exchange/trading/api/market | 行情       |
 | websocket | wss://api.cointiger.pro/exchange-market/ws                   |            |
 
