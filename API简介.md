@@ -1,5 +1,15 @@
 CoinTiger为用户提供了稳定而实用的API接口，可实现获取行情、下单交易等功能。使用API接口可让程序代替人执行策略下单、套利和对冲交易。目前已有上百种策略在Cointiger安全运行。
 
+#### API请求地址
+
+| 请求类型  | 访问地址                                                     | 适用功能   |
+| --------- | ------------------------------------------------------------ | ---------- |
+| https     | Trading_Macro_v2 = https://api.cointiger.pro/exchange/trading/api/v2 | 交易新版本 |
+| https     | Trading_Macro = https://api.cointiger.pro/exchange/trading   | 交易老版本 |
+| https     | Market_Macro = https://api.cointiger.pro/exchange/trading/api/market | 行情       |
+| websocket | wss://api.cointiger.pro/exchange-market/ws                   |            |
+
+
 #### API key 生成
 
 CoinTiger API key申请请去【[https://www.cointiger.com](https://www.cointiger.com)】 - 【个人中心】- 【API管理】页面进行创建。
