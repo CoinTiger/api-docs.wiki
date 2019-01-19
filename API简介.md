@@ -58,10 +58,9 @@ Websocket
 
 API列表
 
-   • REST Api
+• [REST Api](/cointiger/api-docs/wiki/REST-Api-List)
 
-   • Websocket Api
-
+• [Websocket Api](/cointiger/api-docs/wiki/Websocket-Api-List)
  
 
 API社群
