@@ -6,7 +6,7 @@ CoinTiger API key申请请去【[https://www.cointiger.com](https://www.cointige
 
 #### API请求说明
 
-Public Api 请求有REST和Websocket俩种请求方式， [Private Trading Api](cointiger/api-docs/wiki/Private-Trading-Api-历史版本) 请求只有REST一种方式。
+Public Api 请求有REST和Websocket俩种请求方式， [Private Trading Api](/cointiger/api-docs/wiki/Private-Trading-Api-历史版本) 请求只有REST一种方式。
 
 ##### • Public Api
 
