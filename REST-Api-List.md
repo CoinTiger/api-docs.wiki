@@ -28,4 +28,5 @@ Private Trading API使用时，需要使用在CoinTiger申请的Api key和Secret
 | 查询订单详情           | GET {Trading_Macro_v2}/order/details       | [查看](/cointiger/api-docs/wiki/查询某个订单详情-（v2-版本）) |
 | 账户余额               | GET {Trading_Macro}/api/user/balance       | [查看](/cointiger/api-docs/wiki/Trading-获取资金状况)        |
 
+
 Private Trading Api曾做过做过接口升级，新版本[Private Trading Api](/cointiger/api-docs/wiki/REST-Api-List)兼容老版本，新用户可直接使用新版本Api。曾经使用过历史版本用户点击[Private Trading Api](/cointiger/api-docs/wiki/Private-Trading-Api-历史版本) 历史版本查看。
