@@ -4,7 +4,7 @@ CoinTiger Websocket API有一种权限，获取行情（Public Api）。
 
 用户可通过Public API获取最新的市场行情，Public API是公共的，面向所有API用户开放。
 
-点击查看[Websocket请求与订阅说明](cointiger/api-docs/wiki/Public-请求与订阅说明)。
+点击查看[Websocket请求与订阅说明](/cointiger/api-docs/wiki/Public-请求与订阅说明)。
 
 | 功能                       | 详情 |
 | -------------------------- | ---- |
