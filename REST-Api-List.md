@@ -1,8 +1,12 @@
+REST Api List
+
 CoinTiger REST API有两种权限，行情和交易。
 
 Public API
 
 用户可通过Public API获取最新的市场行情，Public API是公共的，面向所有API用户开放。
+
+
 
   功能          	API                                     	详情  
   获取所有交易对信息   	GET {base_url}/{Trading_Macro_v2}/currencys	查看  
@@ -16,6 +20,8 @@ Public API
 Private Trading API
 
 Private Trading API使用时，需要使用在CoinTiger申请的Api key和Secret进行签名,签名规则。 
+
+
 
   功能         	API                                     	详情  
   创建订单       	POST {base_url}/{Trading_Macro_v2}/order	查看  
