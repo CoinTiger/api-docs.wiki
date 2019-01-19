@@ -43,10 +43,10 @@ Websocket
 ​                REST 请求header必须携带参数,要符合 RFC 标准则，例：	
 
 ```
-         Language : zh_CN
-         User-Agent : Mozilla/5.0(Macintosh;U;IntelMacOSX10_6_8;en-
+   Language : zh_CN
+   User-Agent : Mozilla/5.0(Macintosh;U;IntelMacOSX10_6_8;en-
                                us)AppleWebKit/534.50(KHTML,likeGecko)Version/5.1Safari/534.50
-         Referer : https://api.cointiger.com
+   Referer : https://api.cointiger.com
 ```
 
 ​                Private Trading Api需要做签名，Public Api不需要， [ Private Trading API签名规则](cointiger/api-docs/wiki/签名认证)
