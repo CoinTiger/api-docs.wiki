@@ -2,7 +2,7 @@ CoinTiger为用户提供了稳定而实用的API接口，可实现获取行情�
 
 #### API key 生成
 
-CoinTiger API key申请请去【[www.cointiger.com](www.cointiger.com)】 - 【个人中心】- 【API管理】页面进行创建。
+CoinTiger API key申请请去【[https://www.cointiger.com](https://www.cointiger.com)】 - 【个人中心】- 【API管理】页面进行创建。
 
 #### API请求说明
 
