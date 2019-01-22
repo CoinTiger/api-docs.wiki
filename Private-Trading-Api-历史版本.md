@@ -1,6 +1,6 @@
 由于CoinTiger Private Trading Api做过版本升级，此页面内容面向曾经使用v1版本用户。新用户可以直接使用最新版本，点击查看最新版本[Private Trading Api](/cointiger/api-docs/wiki/REST-Api-List)
 
-Private Trading API
+### Private Trading API
 
 Private Trading API使用时，需要使用在CoinTiger申请的Api key和Secret进行签名， [ 签名规则](cointiger/api-docs/wiki/签名认证)。
 
