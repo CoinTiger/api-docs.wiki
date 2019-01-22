@@ -14,7 +14,8 @@ WebSocket API 返回的所有数据都进行了 GZIP 压缩，需要 client 在�
 
 ### 3. 心跳
 
-WebSocket API 支持双向心跳，无论是 Server 还是 Client 都可以发起 `ping` message，对方返回 `pong` message。
+1.默认情况cointiger会维护心跳信息，在连续三次没有收到pong消息，会主动断开连接。
+2.如果客户端维护心跳，则需要在15秒之内发送ping消息到服务端。否则服务端会断开连接。
 
 WebSocket Server 发送心跳：
 
