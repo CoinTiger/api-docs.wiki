@@ -62,24 +62,21 @@ Websocket
 
 ​                Private Trading Api需要做签名，Public Api不需要， [ Private Trading API签名规则](/cointiger/api-docs/wiki/签名认证)
 
-   Websocket：
+​    Websocket： [请求与订阅说明](/cointiger/api-docs/wiki/Public-请求与订阅说明)
 
-[请求与订阅说明](/cointiger/api-docs/wiki/Public-请求与订阅说明)
-
-API列表
+#### API列表
 
 • [REST Api](/cointiger/api-docs/wiki/REST-Api-List)
 
 • [Websocket Api](/cointiger/api-docs/wiki/Websocket-Api-List)
- 
 
-API社群
+#### API社群
 
 欢迎加入CoinTiger API电报群 <https://t.me/CoinTigerAPI>
 
  
 
-API示例
+#### API示例
 
 1. Python : https://github.com/cointiger/CoinTiger_SDK_Python
 
@@ -88,6 +85,5 @@ API示例
 3. Java : https://github.com/cointiger/CoinTiger_SDK_JAVA
 
 4. C# : https://github.com/cointiger/CoinTiger_SDK_CSharp
-
 
 
