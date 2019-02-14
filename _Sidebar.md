@@ -5,7 +5,7 @@
 - [Websocket Api](/cointiger/api-docs/wiki/Websocket-Api-List)
 
 
-### REST API接口（https）
+### REST API接口
 
 - [交易API签名规则](/cointiger/api-docs/wiki/签名认证)
 
