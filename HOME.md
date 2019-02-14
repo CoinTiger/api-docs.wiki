@@ -49,7 +49,7 @@ Websocket
 
 • 签名认证
 
-​    REST：	
+​    **REST**：	
 
 ​                REST 请求header必须携带参数,要符合 RFC 标准则，例：	
 
@@ -62,7 +62,7 @@ Websocket
 
 ​                Private Trading Api需要做签名，Public Api不需要， [ Private Trading API签名规则](/cointiger/api-docs/wiki/签名认证)
 
-​    Websocket： [请求与订阅说明](/cointiger/api-docs/wiki/Public-请求与订阅说明)
+​    **Websocket**： [请求与订阅说明](/cointiger/api-docs/wiki/Public-请求与订阅说明)
 
 #### API列表
 
