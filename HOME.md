@@ -64,7 +64,7 @@ Websocket
 
    Websocket：
 
-[请求与订阅说明](cointiger/api-docs/wiki/Public-请求与订阅说明)
+[请求与订阅说明](/cointiger/api-docs/wiki/Public-请求与订阅说明)
 
 API列表
 
