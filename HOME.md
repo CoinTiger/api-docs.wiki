@@ -45,7 +45,7 @@ Websocket
 
 • BaseURL
 
-​     api.cointiger.com，备用域名api.cointiger.pro
+​     api.cointiger.com，备用域名 api.cointiger.pro (建议做双域名切换)
 
 • 签名认证
 
