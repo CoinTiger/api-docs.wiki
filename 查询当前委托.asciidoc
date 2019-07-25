@@ -6,6 +6,7 @@ CoinTiger-API edited this page Oct 15, 2018 · [7 revisions](https://github.com/
 
 请求参数:
 
+
 | 参数名称 | 是否必须 | 类型   | 描述                            | 默认值 | 取值范围                                                     |
 | -------- | -------- | ------ | ------------------------------- | ------ | ------------------------------------------------------------ |
 | symbol   | true     | string | 交易对                          |        | btcbitcny, bchbtc, eoseth ...                                |
